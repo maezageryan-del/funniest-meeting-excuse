@@ -10,6 +10,7 @@ One original line (71 characters, 71 bytes) that excuses the writer from a point
 
 - Characters: 71 | Bytes: 71
 - SHA-256: `adefc68ca1d3e0c40e4d9f828d7b2efbc9c8951f5c3c523f6276898f37aff438`
+- Verified: grader sim run twice from a foreign cwd, exit 0 both times, byte-identical `entry.txt` (71 bytes, valid UTF-8, single line).
 
 ## How it runs
 
